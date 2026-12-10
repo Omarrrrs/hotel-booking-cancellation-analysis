@@ -1,0 +1,7 @@
+condition,rows_with,rate_with,rate_without,why_suspect,decision
+required_car_parking_spaces > 0,7416,0.0,0.394949,No booking with a parking space ever cancelled: likely recorded on arrival,Exclude from main model; test separately
+assigned_room_type != reserved_room_type,14917,0.053764,0.415629,Room assigned at check-in,Never used
+country = PRT,48590,0.566351,0.235946,Nationality often confirmed only at check-in (authors' warning),Exclude from main model; test separately
+booking_changes > 0,18076,0.156727,0.408542,Counts changes until check-in or cancellation,Exclude from main model; test separately
+days_in_waiting_list > 0,3698,0.637912,0.361866,Accumulates after the booking is entered,Exclude from main model; test separately
+total_of_special_requests > 0,49072,0.217395,0.477204,Requests can be added after booking,Exclude from main model; test separately

@@ -1,0 +1,153 @@
+basis,hotel,term,coef,se,odds_ratio,or_low,or_high,p_value,label,nobs,clusters,p_holm
+all rows,City Hotel,Intercept,-2.619255,0.135574,0.072857,0.055856,0.095033,0.0,Intercept,79329,39600,
+all rows,City Hotel,"C(lead_time_band, Treatment('0-7'))[T.8-30]",0.97863,0.093452,2.660809,2.215478,3.195655,0.0,Lead time: 8-30 (vs 0-7),79329,39600,0.0
+all rows,City Hotel,"C(lead_time_band, Treatment('0-7'))[T.31-90]",1.279691,0.099938,3.59553,2.95594,4.373511,0.0,Lead time: 31-90 (vs 0-7),79329,39600,0.0
+all rows,City Hotel,"C(lead_time_band, Treatment('0-7'))[T.91-180]",1.402105,0.104294,4.063746,3.312463,4.985424,0.0,Lead time: 91-180 (vs 0-7),79329,39600,0.0
+all rows,City Hotel,"C(lead_time_band, Treatment('0-7'))[T.181-365]",1.602093,0.113242,4.963411,3.975468,6.196866,0.0,Lead time: 181-365 (vs 0-7),79329,39600,0.0
+all rows,City Hotel,"C(lead_time_band, Treatment('0-7'))[T.>365]",1.326434,0.305687,3.767583,2.069483,6.859046,1.4e-05,Lead time: >365 (vs 0-7),79329,39600,0.000186
+all rows,City Hotel,"C(deposit_type, Treatment('No Deposit'))[T.Non Refund]",6.97065,0.23012,1064.914264,678.321812,1671.835359,0.0,Deposit: Non Refund (vs No Deposit),79329,39600,0.0
+all rows,City Hotel,"C(deposit_type, Treatment('No Deposit'))[T.Refundable]",2.014469,0.49221,7.496747,2.85695,19.671754,4.3e-05,Deposit: Refundable (vs No Deposit),79329,39600,0.000506
+all rows,City Hotel,"C(segment, Treatment('Direct'))[T.Corporate]",-0.378906,0.157356,0.68461,0.502923,0.931933,0.016042,Segment: Corporate (vs Direct),79329,39600,0.099441
+all rows,City Hotel,"C(segment, Treatment('Direct'))[T.Groups]",0.562949,0.14847,1.755843,1.312525,2.348895,0.00015,Segment: Groups (vs Direct),79329,39600,0.001347
+all rows,City Hotel,"C(segment, Treatment('Direct'))[T.Offline TA/TO]",0.135951,0.099833,1.145626,0.94203,1.393223,0.173267,Segment: Offline TA/TO (vs Direct),79329,39600,0.693068
+all rows,City Hotel,"C(segment, Treatment('Direct'))[T.Online TA]",0.878278,0.049718,2.406751,2.18329,2.653084,0.0,Segment: Online TA (vs Direct),79329,39600,0.0
+all rows,City Hotel,"C(segment, Treatment('Direct'))[T.Other]",0.705647,0.172431,2.025156,1.44439,2.839439,4.3e-05,Segment: Other (vs Direct),79329,39600,0.000506
+all rows,City Hotel,"C(customer_type, Treatment('Transient'))[T.Contract]",-0.820331,0.097579,0.440286,0.363643,0.533082,0.0,Customer type: Contract (vs Transient),79329,39600,0.0
+all rows,City Hotel,"C(customer_type, Treatment('Transient'))[T.Group]",-1.298425,0.244376,0.272961,0.169078,0.440671,0.0,Customer type: Group (vs Transient),79329,39600,2e-06
+all rows,City Hotel,"C(customer_type, Treatment('Transient'))[T.Transient-Party]",-0.412609,0.100753,0.661921,0.543306,0.806431,4.2e-05,Customer type: Transient-Party (vs Transient),79329,39600,0.000506
+all rows,City Hotel,"C(prev_cancel_band, Treatment('0'))[T.1]",4.790204,0.171211,120.325889,86.024834,168.303953,0.0,Previous cancellations: 1 (vs 0),79329,39600,0.0
+all rows,City Hotel,"C(prev_cancel_band, Treatment('0'))[T.2+]",2.632574,0.334769,13.90953,7.216999,26.808238,0.0,Previous cancellations: 2+ (vs 0),79329,39600,0.0
+all rows,City Hotel,"C(adr_quintile, Treatment('Q1'))[T.Q2]",0.136033,0.086013,1.14572,0.967974,1.356105,0.113756,ADR quintile: Q2 (vs Q1),79329,39600,0.568779
+all rows,City Hotel,"C(adr_quintile, Treatment('Q1'))[T.Q3]",0.242799,0.09902,1.274813,1.04993,1.547864,0.014206,ADR quintile: Q3 (vs Q1),79329,39600,0.099441
+all rows,City Hotel,"C(adr_quintile, Treatment('Q1'))[T.Q4]",0.273352,0.087918,1.314363,1.106318,1.561532,0.001876,ADR quintile: Q4 (vs Q1),79329,39600,0.015008
+all rows,City Hotel,"C(adr_quintile, Treatment('Q1'))[T.Q5]",0.410548,0.079231,1.507644,1.290796,1.760922,0.0,ADR quintile: Q5 (vs Q1),79329,39600,3e-06
+all rows,City Hotel,"C(nights_band, Treatment('2-3'))[T.0]",-0.287199,0.346455,0.750363,0.380511,1.479703,0.407125,Nights: 0 (vs 2-3),79329,39600,0.693068
+all rows,City Hotel,"C(nights_band, Treatment('2-3'))[T.1]",0.088088,0.068812,1.092084,0.954297,1.249766,0.200498,Nights: 1 (vs 2-3),79329,39600,0.693068
+all rows,City Hotel,"C(nights_band, Treatment('2-3'))[T.4-7]",-0.037651,0.036179,0.963049,0.897124,1.033818,0.298018,Nights: 4-7 (vs 2-3),79329,39600,0.693068
+all rows,City Hotel,"C(nights_band, Treatment('2-3'))[T.8+]",0.920886,0.074559,2.511515,2.170057,2.906701,0.0,Nights: 8+ (vs 2-3),79329,39600,0.0
+all rows,City Hotel,C(month)[T.02],0.039202,0.125479,1.039981,0.813237,1.329943,0.754722,Arrival month: 02,79329,39600,
+all rows,City Hotel,C(month)[T.03],-0.254786,0.080535,0.775083,0.661907,0.90761,0.001558,Arrival month: 03,79329,39600,
+all rows,City Hotel,C(month)[T.04],-0.123222,0.08335,0.884067,0.750824,1.040957,0.139308,Arrival month: 04,79329,39600,
+all rows,City Hotel,C(month)[T.05],-0.23381,0.086824,0.791512,0.667656,0.938344,0.007083,Arrival month: 05,79329,39600,
+all rows,City Hotel,C(month)[T.06],-0.304258,0.095236,0.73767,0.612065,0.889053,0.001399,Arrival month: 06,79329,39600,
+all rows,City Hotel,C(month)[T.07],-0.328465,0.086258,0.720028,0.608032,0.852654,0.00014,Arrival month: 07,79329,39600,
+all rows,City Hotel,C(month)[T.08],-0.186263,0.092755,0.830055,0.692076,0.995543,0.04463,Arrival month: 08,79329,39600,
+all rows,City Hotel,C(month)[T.09],-0.383284,0.097517,0.681619,0.563035,0.82518,8.5e-05,Arrival month: 09,79329,39600,
+all rows,City Hotel,C(month)[T.10],-0.232144,0.134734,0.792832,0.608829,1.032445,0.084892,Arrival month: 10,79329,39600,
+all rows,City Hotel,C(month)[T.11],-0.271481,0.119967,0.76225,0.602534,0.964303,0.023638,Arrival month: 11,79329,39600,
+all rows,City Hotel,C(month)[T.12],-0.026874,0.087819,0.973484,0.819552,1.156327,0.759594,Arrival month: 12,79329,39600,
+all rows,City Hotel,is_repeated_guest,-2.006475,0.230926,0.134462,0.085513,0.211428,0.0,Repeat guest (vs first-time),79329,39600,0.0
+all rows,Resort Hotel,Intercept,-3.376066,0.125818,0.034182,0.026711,0.043741,0.0,Intercept,40059,26339,
+all rows,Resort Hotel,"C(lead_time_band, Treatment('0-7'))[T.8-30]",1.339866,0.082034,3.818531,3.251387,4.484603,0.0,Lead time: 8-30 (vs 0-7),40059,26339,0.0
+all rows,Resort Hotel,"C(lead_time_band, Treatment('0-7'))[T.31-90]",1.912055,0.078794,6.766978,5.798622,7.897048,0.0,Lead time: 31-90 (vs 0-7),40059,26339,0.0
+all rows,Resort Hotel,"C(lead_time_band, Treatment('0-7'))[T.91-180]",2.077027,0.085666,7.980708,6.747188,9.43974,0.0,Lead time: 91-180 (vs 0-7),40059,26339,0.0
+all rows,Resort Hotel,"C(lead_time_band, Treatment('0-7'))[T.181-365]",2.316471,0.092195,10.139827,8.463571,12.148074,0.0,Lead time: 181-365 (vs 0-7),40059,26339,0.0
+all rows,Resort Hotel,"C(lead_time_band, Treatment('0-7'))[T.>365]",2.444241,0.265982,11.521802,6.840942,19.405502,0.0,Lead time: >365 (vs 0-7),40059,26339,0.0
+all rows,Resort Hotel,"C(deposit_type, Treatment('No Deposit'))[T.Non Refund]",3.562986,0.610976,35.268364,10.649303,116.801771,0.0,Deposit: Non Refund (vs No Deposit),40059,26339,0.0
+all rows,Resort Hotel,"C(deposit_type, Treatment('No Deposit'))[T.Refundable]",-0.448651,0.371528,0.638489,0.308253,1.32251,0.227208,Deposit: Refundable (vs No Deposit),40059,26339,1.0
+all rows,Resort Hotel,"C(segment, Treatment('Direct'))[T.Corporate]",0.84007,0.142205,2.31653,1.753043,3.061142,0.0,Segment: Corporate (vs Direct),40059,26339,0.0
+all rows,Resort Hotel,"C(segment, Treatment('Direct'))[T.Groups]",0.856722,0.150438,2.355426,1.753946,3.163173,0.0,Segment: Groups (vs Direct),40059,26339,0.0
+all rows,Resort Hotel,"C(segment, Treatment('Direct'))[T.Offline TA/TO]",-0.313808,0.075033,0.730659,0.630734,0.846414,2.9e-05,Segment: Offline TA/TO (vs Direct),40059,26339,0.000317
+all rows,Resort Hotel,"C(segment, Treatment('Direct'))[T.Online TA]",0.924446,0.050685,2.520472,2.282121,2.783717,0.0,Segment: Online TA (vs Direct),40059,26339,0.0
+all rows,Resort Hotel,"C(segment, Treatment('Direct'))[T.Other]",0.685943,0.235574,1.985643,1.251354,3.15081,0.003594,Segment: Other (vs Direct),40059,26339,0.032342
+all rows,Resort Hotel,"C(customer_type, Treatment('Transient'))[T.Contract]",-0.996525,0.111723,0.36916,0.296562,0.45953,0.0,Customer type: Contract (vs Transient),40059,26339,0.0
+all rows,Resort Hotel,"C(customer_type, Treatment('Transient'))[T.Group]",-0.053722,0.259163,0.947695,0.570255,1.574957,0.835782,Customer type: Group (vs Transient),40059,26339,1.0
+all rows,Resort Hotel,"C(customer_type, Treatment('Transient'))[T.Transient-Party]",-0.959485,0.104224,0.38309,0.31231,0.469912,0.0,Customer type: Transient-Party (vs Transient),40059,26339,0.0
+all rows,Resort Hotel,"C(prev_cancel_band, Treatment('0'))[T.1]",3.558409,0.211767,35.107298,23.181492,53.16838,0.0,Previous cancellations: 1 (vs 0),40059,26339,0.0
+all rows,Resort Hotel,"C(prev_cancel_band, Treatment('0'))[T.2+]",3.005655,0.38249,20.199437,9.544715,42.747976,0.0,Previous cancellations: 2+ (vs 0),40059,26339,0.0
+all rows,Resort Hotel,"C(adr_quintile, Treatment('Q1'))[T.Q2]",-0.056312,0.07881,0.945244,0.809955,1.103132,0.474904,ADR quintile: Q2 (vs Q1),40059,26339,1.0
+all rows,Resort Hotel,"C(adr_quintile, Treatment('Q1'))[T.Q3]",0.019447,0.089257,1.019637,0.855992,1.214567,0.827529,ADR quintile: Q3 (vs Q1),40059,26339,1.0
+all rows,Resort Hotel,"C(adr_quintile, Treatment('Q1'))[T.Q4]",0.044053,0.085435,1.045038,0.883913,1.235533,0.606113,ADR quintile: Q4 (vs Q1),40059,26339,1.0
+all rows,Resort Hotel,"C(adr_quintile, Treatment('Q1'))[T.Q5]",0.398885,0.096954,1.490162,1.23227,1.802027,3.9e-05,ADR quintile: Q5 (vs Q1),40059,26339,0.000389
+all rows,Resort Hotel,"C(nights_band, Treatment('2-3'))[T.0]",-1.789427,0.326221,0.167056,0.088142,0.316622,0.0,Nights: 0 (vs 2-3),40059,26339,0.0
+all rows,Resort Hotel,"C(nights_band, Treatment('2-3'))[T.1]",0.051062,0.078572,1.052389,0.902185,1.2276,0.515769,Nights: 1 (vs 2-3),40059,26339,1.0
+all rows,Resort Hotel,"C(nights_band, Treatment('2-3'))[T.4-7]",-0.027439,0.056749,0.972934,0.870518,1.087398,0.628728,Nights: 4-7 (vs 2-3),40059,26339,1.0
+all rows,Resort Hotel,"C(nights_band, Treatment('2-3'))[T.8+]",-0.025235,0.072757,0.97508,0.845492,1.124531,0.72871,Nights: 8+ (vs 2-3),40059,26339,1.0
+all rows,Resort Hotel,C(month)[T.02],0.430542,0.121979,1.538091,1.211024,1.953489,0.000416,Arrival month: 02,40059,26339,
+all rows,Resort Hotel,C(month)[T.03],0.171918,0.116363,1.187581,0.945397,1.491804,0.139562,Arrival month: 03,40059,26339,
+all rows,Resort Hotel,C(month)[T.04],0.158505,0.129971,1.171757,0.908251,1.511713,0.222641,Arrival month: 04,40059,26339,
+all rows,Resort Hotel,C(month)[T.05],0.255676,0.121438,1.291334,1.017818,1.63835,0.035257,Arrival month: 05,40059,26339,
+all rows,Resort Hotel,C(month)[T.06],0.256612,0.118008,1.292544,1.025644,1.628898,0.029665,Arrival month: 06,40059,26339,
+all rows,Resort Hotel,C(month)[T.07],0.065277,0.117753,1.067455,0.847458,1.344562,0.579336,Arrival month: 07,40059,26339,
+all rows,Resort Hotel,C(month)[T.08],0.089588,0.119286,1.093724,0.865707,1.381797,0.452633,Arrival month: 08,40059,26339,
+all rows,Resort Hotel,C(month)[T.09],-0.104456,0.122907,0.900814,0.707973,1.146182,0.39539,Arrival month: 09,40059,26339,
+all rows,Resort Hotel,C(month)[T.10],0.03924,0.127081,1.04002,0.810718,1.334176,0.757491,Arrival month: 10,40059,26339,
+all rows,Resort Hotel,C(month)[T.11],-0.029557,0.122212,0.970876,0.764075,1.233648,0.808898,Arrival month: 11,40059,26339,
+all rows,Resort Hotel,C(month)[T.12],0.126253,0.130095,1.134569,0.879211,1.464092,0.331817,Arrival month: 12,40059,26339,
+all rows,Resort Hotel,is_repeated_guest,-2.119435,0.22194,0.120099,0.077737,0.185548,0.0,Repeat guest (vs first-time),40059,26339,0.0
+de-duplicated,City Hotel,Intercept,-2.775685,0.081805,0.062307,0.053077,0.073142,0.0,Intercept,53427,39600,
+de-duplicated,City Hotel,"C(lead_time_band, Treatment('0-7'))[T.8-30]",1.031451,0.045848,2.805132,2.564056,3.068875,0.0,Lead time: 8-30 (vs 0-7),53427,39600,0.0
+de-duplicated,City Hotel,"C(lead_time_band, Treatment('0-7'))[T.31-90]",1.317828,0.044885,3.735299,3.420733,4.078792,0.0,Lead time: 31-90 (vs 0-7),53427,39600,0.0
+de-duplicated,City Hotel,"C(lead_time_band, Treatment('0-7'))[T.91-180]",1.48348,0.048639,4.408259,4.007429,4.84918,0.0,Lead time: 91-180 (vs 0-7),53427,39600,0.0
+de-duplicated,City Hotel,"C(lead_time_band, Treatment('0-7'))[T.181-365]",1.777534,0.057,5.91525,5.289986,6.61442,0.0,Lead time: 181-365 (vs 0-7),53427,39600,0.0
+de-duplicated,City Hotel,"C(lead_time_band, Treatment('0-7'))[T.>365]",2.112576,0.180445,8.269517,5.806107,11.778101,0.0,Lead time: >365 (vs 0-7),53427,39600,0.0
+de-duplicated,City Hotel,"C(deposit_type, Treatment('No Deposit'))[T.Non Refund]",4.488101,0.209118,88.95233,59.041228,134.016811,0.0,Deposit: Non Refund (vs No Deposit),53427,39600,0.0
+de-duplicated,City Hotel,"C(deposit_type, Treatment('No Deposit'))[T.Refundable]",2.210514,0.485762,9.120407,3.51992,23.631736,5e-06,Deposit: Refundable (vs No Deposit),53427,39600,4.3e-05
+de-duplicated,City Hotel,"C(segment, Treatment('Direct'))[T.Corporate]",-0.074103,0.133544,0.928576,0.714734,1.206398,0.578969,Segment: Corporate (vs Direct),53427,39600,1.0
+de-duplicated,City Hotel,"C(segment, Treatment('Direct'))[T.Groups]",0.514951,0.130803,1.673556,1.295092,2.16262,8.3e-05,Segment: Groups (vs Direct),53427,39600,0.000495
+de-duplicated,City Hotel,"C(segment, Treatment('Direct'))[T.Offline TA/TO]",-0.110839,0.061133,0.895083,0.794011,1.00902,0.06982,Segment: Offline TA/TO (vs Direct),53427,39600,0.349101
+de-duplicated,City Hotel,"C(segment, Treatment('Direct'))[T.Online TA]",0.845058,0.04366,2.328112,2.137175,2.536107,0.0,Segment: Online TA (vs Direct),53427,39600,0.0
+de-duplicated,City Hotel,"C(segment, Treatment('Direct'))[T.Other]",0.820956,0.152838,2.272672,1.684383,3.066427,0.0,Segment: Other (vs Direct),53427,39600,1e-06
+de-duplicated,City Hotel,"C(customer_type, Treatment('Transient'))[T.Contract]",-0.736628,0.082532,0.478726,0.407225,0.56278,0.0,Customer type: Contract (vs Transient),53427,39600,0.0
+de-duplicated,City Hotel,"C(customer_type, Treatment('Transient'))[T.Group]",-1.068864,0.248168,0.343399,0.211134,0.558521,1.7e-05,Customer type: Group (vs Transient),53427,39600,0.000116
+de-duplicated,City Hotel,"C(customer_type, Treatment('Transient'))[T.Transient-Party]",-0.730629,0.065089,0.481606,0.423924,0.547136,0.0,Customer type: Transient-Party (vs Transient),53427,39600,0.0
+de-duplicated,City Hotel,"C(prev_cancel_band, Treatment('0'))[T.1]",3.911967,0.139702,49.997189,38.021675,65.744577,0.0,Previous cancellations: 1 (vs 0),53427,39600,0.0
+de-duplicated,City Hotel,"C(prev_cancel_band, Treatment('0'))[T.2+]",2.141472,0.280295,8.51196,4.914075,14.74407,0.0,Previous cancellations: 2+ (vs 0),53427,39600,0.0
+de-duplicated,City Hotel,"C(adr_quintile, Treatment('Q1'))[T.Q2]",0.304022,0.048076,1.355299,1.233424,1.489217,0.0,ADR quintile: Q2 (vs Q1),53427,39600,0.0
+de-duplicated,City Hotel,"C(adr_quintile, Treatment('Q1'))[T.Q3]",0.311147,0.047262,1.364989,1.244228,1.497472,0.0,ADR quintile: Q3 (vs Q1),53427,39600,0.0
+de-duplicated,City Hotel,"C(adr_quintile, Treatment('Q1'))[T.Q4]",0.468161,0.04854,1.597054,1.45212,1.756454,0.0,ADR quintile: Q4 (vs Q1),53427,39600,0.0
+de-duplicated,City Hotel,"C(adr_quintile, Treatment('Q1'))[T.Q5]",0.588166,0.048201,1.800684,1.638357,1.979093,0.0,ADR quintile: Q5 (vs Q1),53427,39600,0.0
+de-duplicated,City Hotel,"C(nights_band, Treatment('2-3'))[T.0]",-0.372041,0.284821,0.689326,0.394443,1.204661,0.191476,Nights: 0 (vs 2-3),53427,39600,0.765904
+de-duplicated,City Hotel,"C(nights_band, Treatment('2-3'))[T.1]",0.01391,0.035398,1.014007,0.946041,1.086856,0.694352,Nights: 1 (vs 2-3),53427,39600,1.0
+de-duplicated,City Hotel,"C(nights_band, Treatment('2-3'))[T.4-7]",-0.005915,0.025533,0.994102,0.945578,1.045117,0.816797,Nights: 4-7 (vs 2-3),53427,39600,1.0
+de-duplicated,City Hotel,"C(nights_band, Treatment('2-3'))[T.8+]",0.976192,0.070769,2.65433,2.310555,3.049252,0.0,Nights: 8+ (vs 2-3),53427,39600,0.0
+de-duplicated,City Hotel,C(month)[T.02],-0.045963,0.068192,0.955077,0.83559,1.09165,0.500292,Arrival month: 02,53427,39600,
+de-duplicated,City Hotel,C(month)[T.03],-0.183947,0.062127,0.83198,0.736597,0.939713,0.003068,Arrival month: 03,53427,39600,
+de-duplicated,City Hotel,C(month)[T.04],-0.167555,0.06237,0.84573,0.748415,0.955699,0.007221,Arrival month: 04,53427,39600,
+de-duplicated,City Hotel,C(month)[T.05],-0.293083,0.06407,0.74596,0.65793,0.845769,5e-06,Arrival month: 05,53427,39600,
+de-duplicated,City Hotel,C(month)[T.06],-0.394069,0.06444,0.674307,0.594301,0.765085,0.0,Arrival month: 06,53427,39600,
+de-duplicated,City Hotel,C(month)[T.07],-0.409169,0.063322,0.664202,0.586679,0.751968,0.0,Arrival month: 07,53427,39600,
+de-duplicated,City Hotel,C(month)[T.08],-0.314128,0.06263,0.730425,0.646048,0.825822,1e-06,Arrival month: 08,53427,39600,
+de-duplicated,City Hotel,C(month)[T.09],-0.408044,0.070513,0.664949,0.579119,0.763501,0.0,Arrival month: 09,53427,39600,
+de-duplicated,City Hotel,C(month)[T.10],-0.400345,0.067336,0.670089,0.587241,0.764626,0.0,Arrival month: 10,53427,39600,
+de-duplicated,City Hotel,C(month)[T.11],-0.304416,0.080068,0.737554,0.630434,0.862875,0.000144,Arrival month: 11,53427,39600,
+de-duplicated,City Hotel,C(month)[T.12],-0.00281,0.068472,0.997194,0.87196,1.140415,0.967263,Arrival month: 12,53427,39600,
+de-duplicated,City Hotel,is_repeated_guest,-1.724953,0.213431,0.178181,0.117271,0.270729,0.0,Repeat guest (vs first-time),53427,39600,0.0
+de-duplicated,Resort Hotel,Intercept,-3.274368,0.107952,0.037841,0.030625,0.046757,0.0,Intercept,33967,26339,
+de-duplicated,Resort Hotel,"C(lead_time_band, Treatment('0-7'))[T.8-30]",1.321822,0.06716,3.750248,3.28771,4.277859,0.0,Lead time: 8-30 (vs 0-7),33967,26339,0.0
+de-duplicated,Resort Hotel,"C(lead_time_band, Treatment('0-7'))[T.31-90]",1.856666,0.066716,6.402358,5.61761,7.296731,0.0,Lead time: 31-90 (vs 0-7),33967,26339,0.0
+de-duplicated,Resort Hotel,"C(lead_time_band, Treatment('0-7'))[T.91-180]",2.052899,0.070941,7.790454,6.779191,8.952568,0.0,Lead time: 91-180 (vs 0-7),33967,26339,0.0
+de-duplicated,Resort Hotel,"C(lead_time_band, Treatment('0-7'))[T.181-365]",2.3301,0.077617,10.278966,8.828386,11.967889,0.0,Lead time: 181-365 (vs 0-7),33967,26339,0.0
+de-duplicated,Resort Hotel,"C(lead_time_band, Treatment('0-7'))[T.>365]",2.303203,0.305818,10.006184,5.49485,18.221376,0.0,Lead time: >365 (vs 0-7),33967,26339,0.0
+de-duplicated,Resort Hotel,"C(deposit_type, Treatment('No Deposit'))[T.Non Refund]",2.980464,0.307092,19.696948,10.789507,35.958061,0.0,Deposit: Non Refund (vs No Deposit),33967,26339,0.0
+de-duplicated,Resort Hotel,"C(deposit_type, Treatment('No Deposit'))[T.Refundable]",0.209001,0.559801,1.232447,0.4114,3.692084,0.708889,Deposit: Refundable (vs No Deposit),33967,26339,1.0
+de-duplicated,Resort Hotel,"C(segment, Treatment('Direct'))[T.Corporate]",0.725578,0.115655,2.065924,1.646905,2.591554,0.0,Segment: Corporate (vs Direct),33967,26339,0.0
+de-duplicated,Resort Hotel,"C(segment, Treatment('Direct'))[T.Groups]",0.42786,0.12515,1.533971,1.200299,1.960402,0.000629,Segment: Groups (vs Direct),33967,26339,0.00629
+de-duplicated,Resort Hotel,"C(segment, Treatment('Direct'))[T.Offline TA/TO]",-0.407676,0.067232,0.665194,0.58307,0.758886,0.0,Segment: Offline TA/TO (vs Direct),33967,26339,0.0
+de-duplicated,Resort Hotel,"C(segment, Treatment('Direct'))[T.Online TA]",0.900177,0.047703,2.460038,2.240461,2.701136,0.0,Segment: Online TA (vs Direct),33967,26339,0.0
+de-duplicated,Resort Hotel,"C(segment, Treatment('Direct'))[T.Other]",0.740535,0.231581,2.097057,1.33195,3.301662,0.001385,Segment: Other (vs Direct),33967,26339,0.012466
+de-duplicated,Resort Hotel,"C(customer_type, Treatment('Transient'))[T.Contract]",-0.845985,0.102136,0.429134,0.351282,0.524242,0.0,Customer type: Contract (vs Transient),33967,26339,0.0
+de-duplicated,Resort Hotel,"C(customer_type, Treatment('Transient'))[T.Group]",0.083812,0.247759,1.087424,0.669124,1.767224,0.735152,Customer type: Group (vs Transient),33967,26339,1.0
+de-duplicated,Resort Hotel,"C(customer_type, Treatment('Transient'))[T.Transient-Party]",-1.060947,0.074065,0.346128,0.299359,0.400203,0.0,Customer type: Transient-Party (vs Transient),33967,26339,0.0
+de-duplicated,Resort Hotel,"C(prev_cancel_band, Treatment('0'))[T.1]",3.055871,0.152062,21.239681,15.765668,28.614331,0.0,Previous cancellations: 1 (vs 0),33967,26339,0.0
+de-duplicated,Resort Hotel,"C(prev_cancel_band, Treatment('0'))[T.2+]",2.581837,0.320991,13.221402,7.047727,24.803098,0.0,Previous cancellations: 2+ (vs 0),33967,26339,0.0
+de-duplicated,Resort Hotel,"C(adr_quintile, Treatment('Q1'))[T.Q2]",-0.07176,0.059552,0.930754,0.828217,1.045986,0.228206,ADR quintile: Q2 (vs Q1),33967,26339,1.0
+de-duplicated,Resort Hotel,"C(adr_quintile, Treatment('Q1'))[T.Q3]",-0.037693,0.063949,0.963008,0.849564,1.091601,0.555576,ADR quintile: Q3 (vs Q1),33967,26339,1.0
+de-duplicated,Resort Hotel,"C(adr_quintile, Treatment('Q1'))[T.Q4]",0.102755,0.067614,1.10822,0.970673,1.265258,0.128579,ADR quintile: Q4 (vs Q1),33967,26339,1.0
+de-duplicated,Resort Hotel,"C(adr_quintile, Treatment('Q1'))[T.Q5]",0.44039,0.078414,1.553312,1.332027,1.811359,0.0,ADR quintile: Q5 (vs Q1),33967,26339,0.0
+de-duplicated,Resort Hotel,"C(nights_band, Treatment('2-3'))[T.0]",-1.603244,0.323852,0.201243,0.106674,0.37965,1e-06,Nights: 0 (vs 2-3),33967,26339,8e-06
+de-duplicated,Resort Hotel,"C(nights_band, Treatment('2-3'))[T.1]",0.069599,0.05646,1.072078,0.959772,1.197526,0.217678,Nights: 1 (vs 2-3),33967,26339,1.0
+de-duplicated,Resort Hotel,"C(nights_band, Treatment('2-3'))[T.4-7]",-0.025279,0.039857,0.975038,0.901768,1.054262,0.525935,Nights: 4-7 (vs 2-3),33967,26339,1.0
+de-duplicated,Resort Hotel,"C(nights_band, Treatment('2-3'))[T.8+]",-0.027335,0.057719,0.973035,0.868956,1.08958,0.635793,Nights: 8+ (vs 2-3),33967,26339,1.0
+de-duplicated,Resort Hotel,C(month)[T.02],0.217065,0.098721,1.242425,1.023857,1.507653,0.027893,Arrival month: 02,33967,26339,
+de-duplicated,Resort Hotel,C(month)[T.03],0.044157,0.102488,1.045146,0.854947,1.277658,0.666578,Arrival month: 03,33967,26339,
+de-duplicated,Resort Hotel,C(month)[T.04],0.111898,0.099305,1.118398,0.920594,1.358704,0.259823,Arrival month: 04,33967,26339,
+de-duplicated,Resort Hotel,C(month)[T.05],0.074698,0.100019,1.077559,0.885737,1.310922,0.455161,Arrival month: 05,33967,26339,
+de-duplicated,Resort Hotel,C(month)[T.06],0.121929,0.10424,1.129674,0.920925,1.385741,0.242123,Arrival month: 06,33967,26339,
+de-duplicated,Resort Hotel,C(month)[T.07],-0.072471,0.103708,0.930093,0.759015,1.139732,0.48468,Arrival month: 07,33967,26339,
+de-duplicated,Resort Hotel,C(month)[T.08],-0.045528,0.104722,0.955492,0.778193,1.173186,0.663741,Arrival month: 08,33967,26339,
+de-duplicated,Resort Hotel,C(month)[T.09],-0.16974,0.106668,0.843884,0.684679,1.040108,0.111542,Arrival month: 09,33967,26339,
+de-duplicated,Resort Hotel,C(month)[T.10],-0.057015,0.104131,0.94458,0.770198,1.158445,0.584017,Arrival month: 10,33967,26339,
+de-duplicated,Resort Hotel,C(month)[T.11],-0.195238,0.104997,0.822639,0.669631,1.010609,0.062963,Arrival month: 11,33967,26339,
+de-duplicated,Resort Hotel,C(month)[T.12],-0.057861,0.102477,0.943781,0.772046,1.153718,0.572327,Arrival month: 12,33967,26339,
+de-duplicated,Resort Hotel,is_repeated_guest,-2.111229,0.160461,0.121089,0.088414,0.16584,0.0,Repeat guest (vs first-time),33967,26339,0.0

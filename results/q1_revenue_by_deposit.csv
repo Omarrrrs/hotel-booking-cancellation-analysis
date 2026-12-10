@@ -1,0 +1,7 @@
+hotel,deposit_type,bookings,cancelled,revenue_at_risk,share_of_hotel_at_risk,period_12m
+City Hotel,No Deposit,35191,11632,4876259.8,0.752372,Sep 2016-Aug 2017
+City Hotel,Non Refund,5992,5991,1594299.83,0.245989,Sep 2016-Aug 2017
+City Hotel,Refundable,15,14,10621.12,0.001639,Sep 2016-Aug 2017
+Resort Hotel,No Deposit,18807,5113,3050048.76,0.952231,Sep 2016-Aug 2017
+Resort Hotel,Non Refund,560,551,145182.85,0.045326,Sep 2016-Aug 2017
+Resort Hotel,Refundable,32,14,7825.05,0.002443,Sep 2016-Aug 2017

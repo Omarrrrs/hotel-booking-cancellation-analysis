@@ -1,0 +1,20 @@
+step,operation,columns,issue,treatment,records_affected,rows_before,rows_after
+1,Parse types,"is_canceled, lead_time, arrival_date_year, arrival_date_week_number, arrival_date_day_of_month, stays_in_weekend_nights, stays_in_week_nights, adults, babies, is_repeated_guest, previous_cancellations, previous_bookings_not_canceled, booking_changes, days_in_waiting_list, required_car_parking_spaces, total_of_special_requests, adr",All columns read as text to expose placeholders,Cast count/flag columns to integer and adr to float (all values parsed),0,119390,119390
+2,Impute children,children,Text 'NA' in children (all City Hotel),Set to 0 (modal value) and flag dq_children_imputed,4,119390,119390
+3,Assemble arrival date,arrival_date_year/month/day_of_month,Arrival date split over three columns,Built arrival_date; all rows valid,0,119390,119390
+4,Check week number,arrival_date_week_number,Week numbering convention undocumented,Verified against SQL Server DATEPART(week) convention; kept unchanged,0,119390,119390
+5,Recode agent NULL,agent,"'NULL' means not applicable (no agent/company), per the data authors",Recoded to 'none'; derived has_agent,16340,119390,119390
+6,Recode company NULL,company,"'NULL' means not applicable (no agent/company), per the data authors",Recoded to 'none'; derived has_company,112593,119390,119390
+7,Recode country NULL,country,'NULL' country not covered by the authors' not-applicable rule,Recoded to 'UNK' (unknown),488,119390,119390
+8,Recode meal Undefined,meal,"'Undefined' and 'SC' both mean no meal package, per the data authors",Recoded 'Undefined' to 'SC',1169,119390,119390
+9,Keep market_segment Undefined,market_segment,"'Undefined' category, meaning not documented",Kept as its own level; pooled with rare levels in models,2,119390,119390
+10,Keep distribution_channel Undefined,distribution_channel,"'Undefined' category, meaning not documented",Kept as its own level; pooled with rare levels in models,5,119390,119390
+11,Invalidate ADR outliers,adr,"ADR < 0 or > 1,000 (next-highest value is 510)",adr_clean set to missing and flagged; excluded from revenue totals,2,119390,119390
+12,Flag zero ADR,adr,ADR = 0 (complimentary and other zero-rate stays),Kept (plausible business value); flagged dq_adr_zero,1959,119390,119390
+13,Flag zero-night stays,"stays_in_weekend_nights, stays_in_week_nights",Booking with 0 nights,Kept and flagged; booked revenue = 0,715,119390,119390
+14,Flag zero-guest bookings,"adults, children, babies",Booking with 0 guests,Kept and flagged (cannot tell placeholder from error),180,119390,119390
+15,Flag implausible party size,"adults, babies",adults > 4 or babies > 3 in one booking (single-room grain),Kept and flagged (likely group placeholder records),18,119390,119390
+16,Derive booked revenue,"adr, nights",No revenue column in the source,booked_revenue = adr_clean x total_nights (missing where ADR invalid),2,119390,119390
+17,Check outcome consistency,"is_canceled, reservation_status",is_canceled = 1 should equal Canceled + No-Show,Verified: all rows consistent; is_no_show derived,0,119390,119390
+18,Flag status-date inconsistencies,reservation_status_date,Check-out date != arrival + nights; no-show date != arrival; cancellation after arrival or before booking,Kept and flagged (early departures are a plausible explanation),28,119390,119390
+19,Flag exact duplicates,all 32 columns,Rows identical across every column; no booking ID to tell them apart,Kept in the primary table and flagged; de-duplicated sensitivity analysis,31994,119390,119390

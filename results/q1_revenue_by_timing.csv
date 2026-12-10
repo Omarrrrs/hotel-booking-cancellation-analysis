@@ -1,0 +1,19 @@
+hotel,cancel_timing,bookings,revenue_at_risk,share_of_hotel_at_risk,period_12m
+City Hotel,>90 days,7276,2681373.89,0.413717,Sep 2016-Aug 2017
+City Hotel,31-90 days,4760,1760197.06,0.271586,Sep 2016-Aug 2017
+City Hotel,8-30 days,3705,1388971.74,0.214308,Sep 2016-Aug 2017
+City Hotel,1-7 days,1290,458268.29,0.070708,Sep 2016-Aug 2017
+City Hotel,Same day,243,62287.1,0.00961,Sep 2016-Aug 2017
+City Hotel,No-show,363,130082.67,0.020071,Sep 2016-Aug 2017
+Resort Hotel,>90 days,2074,1456344.1,0.454673,Sep 2016-Aug 2017
+Resort Hotel,31-90 days,1611,923326.27,0.288264,Sep 2016-Aug 2017
+Resort Hotel,8-30 days,1294,623550.68,0.194674,Sep 2016-Aug 2017
+Resort Hotel,1-7 days,387,118755.18,0.037076,Sep 2016-Aug 2017
+Resort Hotel,Same day,171,32172.54,0.010044,Sep 2016-Aug 2017
+Resort Hotel,No-show,141,48907.89,0.015269,Sep 2016-Aug 2017
+Both hotels,1-7 days,1677,577023.47,0.059584,Sep 2016-Aug 2017
+Both hotels,31-90 days,6371,2683523.33,0.277102,Sep 2016-Aug 2017
+Both hotels,8-30 days,4999,2012522.42,0.207814,Sep 2016-Aug 2017
+Both hotels,>90 days,9350,4137717.99,0.427263,Sep 2016-Aug 2017
+Both hotels,No-show,504,178990.56,0.018483,Sep 2016-Aug 2017
+Both hotels,Same day,414,94459.64,0.009754,Sep 2016-Aug 2017

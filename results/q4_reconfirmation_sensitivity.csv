@@ -1,0 +1,9 @@
+parameter,case,value,net_value,base_net_value,threshold
+effectiveness,least favourable,0.05,58485.5411,198040.5251,0.2
+effectiveness,most favourable,0.25,616705.4771,198040.5251,0.2
+adverse_rate,least favourable,0.03,131977.6393,198040.5251,0.2
+adverse_rate,most favourable,0.0,231071.968,198040.5251,0.2
+resale_rate,least favourable,0.75,75001.26255,198040.5251,0.2
+resale_rate,most favourable,0.25,321079.78765,198040.5251,0.2
+contact_cost,least favourable,5.0,125983.5251,198040.5251,0.2
+contact_cost,most favourable,0.5,234069.0251,198040.5251,0.2

@@ -1,0 +1,4 @@
+strata,or_mh,ci_low,ci_high,p_null,p_homogeneity,strata_used
+hotel x segment x lead-time band,376.178904,302.806818,467.329529,0.0,0.0,40
++ country,267.531764,189.897669,376.904282,0.0,0.0,56
++ agent,419.130548,301.657833,582.349923,0.0,0.0,133

@@ -1,0 +1,9 @@
+hotel,term,coef,se,odds_ratio,or_low,or_high,p_value,label
+City Hotel,"C(special_requests_band, Treatment('0'))[T.1]",-1.330641,0.033115,0.264308,0.247698,0.282031,0.0,special_requests_band: 1 (vs 0)
+City Hotel,"C(special_requests_band, Treatment('0'))[T.2+]",-1.618708,0.040449,0.198155,0.183052,0.214503,0.0,special_requests_band: 2+ (vs 0)
+City Hotel,"C(booking_changes_band, Treatment('0'))[T.1]",-1.08979,0.064165,0.336287,0.296547,0.381353,0.0,booking_changes_band: 1 (vs 0)
+City Hotel,"C(booking_changes_band, Treatment('0'))[T.2+]",-0.533991,0.066056,0.586261,0.515067,0.667295,0.0,booking_changes_band: 2+ (vs 0)
+Resort Hotel,"C(special_requests_band, Treatment('0'))[T.1]",-0.958277,0.043675,0.383553,0.352086,0.417832,0.0,special_requests_band: 1 (vs 0)
+Resort Hotel,"C(special_requests_band, Treatment('0'))[T.2+]",-1.149381,0.052938,0.316833,0.285607,0.351472,0.0,special_requests_band: 2+ (vs 0)
+Resort Hotel,"C(booking_changes_band, Treatment('0'))[T.1]",-0.929696,0.066121,0.394674,0.346702,0.449283,0.0,booking_changes_band: 1 (vs 0)
+Resort Hotel,"C(booking_changes_band, Treatment('0'))[T.2+]",-0.979305,0.09635,0.375572,0.310942,0.453635,0.0,booking_changes_band: 2+ (vs 0)

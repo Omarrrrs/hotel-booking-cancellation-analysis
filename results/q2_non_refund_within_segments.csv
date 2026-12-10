@@ -1,0 +1,6 @@
+hotel,market_segment,size_no_deposit,size_non_refund,sum_no_deposit,sum_non_refund,rate_non_refund,low_non_refund,high_non_refund,rate_no_deposit,low_no_deposit,high_no_deposit
+City Hotel,Corporate,2673.0,309.0,346.0,294.0,0.951456,0.921461,0.970364,0.129443,0.117247,0.142702
+City Hotel,Groups,6314.0,7660.0,1967.0,7656.0,0.999478,0.998658,0.999797,0.31153,0.300224,0.323065
+City Hotel,Offline TA/TO,11890.0,4855.0,2319.0,4854.0,0.999794,0.998834,0.999964,0.195038,0.188015,0.202258
+Resort Hotel,Groups,4195.0,1512.0,1007.0,1454.0,0.96164,0.950731,0.970209,0.240048,0.227364,0.253207
+Resort Hotel,Offline TA/TO,7319.0,151.0,987.0,149.0,0.986755,0.952998,0.99636,0.134854,0.12722,0.142872

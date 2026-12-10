@@ -1,0 +1,12 @@
+check,value,expected,status
+Raw rows,119390,119390,pass
+Raw columns,32,32,pass
+Rows after cleaning (no rows dropped),119390,119390,pass
+Arrival dates outside 2015-07-01..2017-08-31,0,0,pass
+is_canceled disagreeing with reservation_status,0,0,pass
+Exact duplicate rows flagged,31994,31994,pass
+'NULL' left in agent/company/country,0,0,pass
+'Undefined' left in meal,0,0,pass
+Invalid ADR flagged,2,2,pass
+"adr_clean outside 0-1,000",0,0,pass
+Stored processed table equals pipeline output,0,0,pass

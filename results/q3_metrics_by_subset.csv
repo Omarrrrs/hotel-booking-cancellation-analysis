@@ -1,0 +1,13 @@
+model,subset,n,observed_rate,mean_predicted,roc_auc,pr_auc,brier,log_loss
+rate lookup rule,City Hotel,27508,0.425004,0.39721,0.746191,0.711137,0.182975,0.529622
+rate lookup rule,Resort Hotel,13179,0.307611,0.243467,0.675478,0.448699,0.191831,0.560741
+rate lookup rule,"Both hotels, de-duplicated rows",31692,0.319103,0.281004,0.650614,0.439225,0.200957,0.582613
+rate lookup rule,"Both hotels, no-deposit bookings",36534,0.31754,0.278086,0.631389,0.401092,0.205881,0.595287
+logistic (main),City Hotel,27508,0.425004,0.425897,0.814403,0.802249,0.166358,0.494238
+logistic (main),Resort Hotel,13179,0.307611,0.251329,0.801235,0.663282,0.164178,0.496557
+logistic (main),"Both hotels, de-duplicated rows",31692,0.319103,0.309878,0.757221,0.579217,0.178994,0.53282
+logistic (main),"Both hotels, no-deposit bookings",36534,0.31754,0.302063,0.742765,0.538758,0.184027,0.546392
+gradient boosting,City Hotel,27508,0.425004,0.414646,0.820948,0.805871,0.163211,0.479773
+gradient boosting,Resort Hotel,13179,0.307611,0.241734,0.796375,0.655796,0.164827,0.503709
+gradient boosting,"Both hotels, de-duplicated rows",31692,0.319103,0.298019,0.760344,0.586744,0.177581,0.529119
+gradient boosting,"Both hotels, no-deposit bookings",36534,0.31754,0.286419,0.751142,0.552171,0.181896,0.541599

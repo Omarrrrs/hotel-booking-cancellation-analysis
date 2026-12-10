@@ -1,0 +1,23 @@
+hotel,variable,count,mean,std,min,50%,90%,99%,max
+City Hotel,lead_time,79330.0,109.735724,110.948526,0.0,74.0,277.0,461.0,629.0
+City Hotel,total_nights,79330.0,2.978142,1.862937,0.0,3.0,5.0,9.0,57.0
+City Hotel,adr_clean,79329.0,105.237722,39.342675,0.0,99.9,156.26,228.0,510.0
+City Hotel,adults,79330.0,1.850977,0.509292,0.0,2.0,2.0,3.0,4.0
+City Hotel,kids,79330.0,0.096307,0.383551,0.0,0.0,0.0,2.0,10.0
+City Hotel,previous_cancellations,79330.0,0.079743,0.415472,0.0,0.0,0.0,1.0,21.0
+City Hotel,previous_bookings_not_canceled,79330.0,0.132371,1.693411,0.0,0.0,0.0,3.0,72.0
+City Hotel,booking_changes,79330.0,0.187369,0.60862,0.0,0.0,1.0,2.0,21.0
+City Hotel,days_in_waiting_list,79330.0,3.226774,20.87089,0.0,0.0,0.0,91.0,391.0
+City Hotel,total_of_special_requests,79330.0,0.546918,0.780776,0.0,0.0,2.0,3.0,5.0
+City Hotel,required_car_parking_spaces,79330.0,0.024367,0.154919,0.0,0.0,0.0,1.0,3.0
+Resort Hotel,lead_time,40060.0,92.675686,97.285315,0.0,57.0,238.0,379.0,737.0
+Resort Hotel,total_nights,40060.0,4.318547,3.380273,0.0,3.0,8.0,14.0,69.0
+Resort Hotel,adr_clean,40059.0,94.955459,61.441099,0.0,75.0,189.0,281.0,508.0
+Resort Hotel,adults,40060.0,1.867149,0.697285,0.0,2.0,2.0,3.0,55.0
+Resort Hotel,kids,40060.0,0.142586,0.463166,0.0,0.0,0.0,2.0,10.0
+Resort Hotel,previous_cancellations,40060.0,0.101722,1.335115,0.0,0.0,0.0,1.0,26.0
+Resort Hotel,previous_bookings_not_canceled,40060.0,0.146455,1.001955,0.0,0.0,0.0,4.0,30.0
+Resort Hotel,booking_changes,40060.0,0.287968,0.726548,0.0,0.0,1.0,3.0,17.0
+Resort Hotel,days_in_waiting_list,40060.0,0.527758,7.42858,0.0,0.0,0.0,0.0,185.0
+Resort Hotel,total_of_special_requests,40060.0,0.61977,0.81393,0.0,0.0,2.0,3.0,5.0
+Resort Hotel,required_car_parking_spaces,40060.0,0.138068,0.351001,0.0,0.0,1.0,1.0,8.0

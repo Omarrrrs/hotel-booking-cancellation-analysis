@@ -1,0 +1,21 @@
+dimension,level,rows,duplicate_rows,duplicate_share
+market_segment,Aviation,237,10,0.042194
+market_segment,Complementary,743,41,0.055182
+market_segment,Corporate,5295,1083,0.204533
+market_segment,Direct,12606,802,0.06362
+market_segment,Groups,19811,14869,0.750543
+market_segment,Offline TA/TO,24219,10330,0.426525
+market_segment,Online TA,56477,4859,0.086035
+market_segment,Undefined,2,0,0.0
+deposit_type,No Deposit,104641,18390,0.175744
+deposit_type,Non Refund,14587,13549,0.928841
+deposit_type,Refundable,162,55,0.339506
+customer_type,Contract,4076,937,0.229882
+customer_type,Group,577,33,0.057192
+customer_type,Transient,89613,17627,0.196701
+customer_type,Transient-Party,25124,13397,0.533235
+reservation_status,Canceled,43017,20006,0.465072
+reservation_status,Check-Out,75166,11795,0.156919
+reservation_status,No-Show,1207,193,0.159901
+hotel,City Hotel,79330,25902,0.32651
+hotel,Resort Hotel,40060,6092,0.152072

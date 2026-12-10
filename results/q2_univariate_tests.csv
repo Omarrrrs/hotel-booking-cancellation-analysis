@@ -1,0 +1,53 @@
+basis,hotel,variable,timing,levels,rows_excluded_small_levels,chi2,dof,p_value,cramers_v,min_expected,n,lowest_rate,highest_rate,spread_pp,p_holm
+all rows,City Hotel,Lead time (days),booking time,6,0,8343.807475,5,0.0,0.324312,1128.297088,79330,0.122039,0.711169,58.912941,0.0
+all rows,City Hotel,Deposit type,derived from payments up to cancellation,2,20,21320.156636,1,0.0,0.518479,5368.508183,79310,0.304687,0.998135,69.344811,0.0
+all rows,City Hotel,Market segment,booking time,6,0,6760.775904,5,0.0,0.291931,325.887584,79330,0.151088,0.688587,53.749841,0.0
+all rows,City Hotel,Distribution channel,booking time,4,4,2384.378454,3,0.0,0.173372,80.527368,79326,0.181711,0.450257,26.854654,0.0
+all rows,City Hotel,Customer type,booking time,4,0,1853.741617,3,0.0,0.152864,122.260003,79330,0.098976,0.480435,38.145867,0.0
+all rows,City Hotel,Previous cancellations,booking time,3,0,6772.784458,2,0.0,0.29219,97.641094,79330,0.230769,0.962949,73.217936,0.0
+all rows,City Hotel,Repeat guest,booking time,2,0,343.889678,1,0.0,0.06584,847.891895,79330,0.217028,0.422534,20.550601,0.0
+all rows,City Hotel,Reserved room type,booking time,6,24,440.12198,5,0.0,0.074496,201.928076,79306,0.245868,0.435306,18.943857,0.0
+all rows,City Hotel,ADR quintile (within hotel),as of day before arrival,5,0,227.765517,4,0.0,0.053583,5953.498317,79329,0.394016,0.462423,6.840722,0.0
+all rows,City Hotel,Stay length (nights),may change at check-in,5,0,1372.478493,4,0.0,0.131533,138.116249,79330,0.069486,0.541667,47.218026,0.0
+all rows,City Hotel,Special requests,after booking,3,0,8692.481572,2,0.0,0.331019,4153.084659,79330,0.205064,0.549242,34.417823,0.0
+all rows,City Hotel,Parking spaces,after booking,2,0,1413.446786,1,0.0,0.133481,803.661314,79330,0.0,0.427652,42.765232,0.0
+all rows,City Hotel,Booking changes,after booking,3,0,3191.715464,2,0.0,0.200583,1266.830606,79330,0.137445,0.454997,31.755227,0.0
+all rows,Resort Hotel,Lead time (days),booking time,6,0,3341.926184,5,0.0,0.28883,123.269296,40060,0.065227,0.466216,40.09891,0.0
+all rows,Resort Hotel,Deposit type,derived from payments up to cancellation,3,0,4174.258421,2,0.0,0.3228,39.423964,40060,0.15493,0.95986,80.493081,0.0
+all rows,Resort Hotel,Market segment,booking time,6,0,2559.397258,5,0.0,0.252763,55.804343,40060,0.134807,0.42392,28.911319,0.0
+all rows,Resort Hotel,Distribution channel,booking time,3,1,741.375111,2,0.0,0.136041,907.60673,40059,0.168468,0.314918,14.645,0.0
+all rows,Resort Hotel,Customer type,booking time,4,0,799.223298,3,0.0,0.141247,78.847928,40060,0.088401,0.311695,22.329429,0.0
+all rows,Resort Hotel,Previous cancellations,booking time,3,0,1800.680127,2,0.0,0.212013,55.249076,40060,0.261722,0.874372,61.26498,0.0
+all rows,Resort Hotel,Repeat guest,booking time,2,0,429.653799,1,0.0,0.103563,493.632451,40060,0.06243,0.287629,22.519895,0.0
+all rows,Resort Hotel,Reserved room type,booking time,7,11,267.621928,6,0.0,0.081746,166.843567,40049,0.162749,0.407654,24.490527,0.0
+all rows,Resort Hotel,ADR quintile (within hotel),as of day before arrival,5,0,511.653332,4,0.0,0.113015,2180.310692,40059,0.212948,0.356571,14.362248,0.0
+all rows,Resort Hotel,Stay length (nights),may change at check-in,5,0,935.759482,4,0.0,0.152836,106.611283,40060,0.03125,0.321422,29.017188,0.0
+all rows,Resort Hotel,Special requests,after booking,3,0,512.741527,2,0.0,0.113134,1636.094508,40060,0.219973,0.322705,10.273181,0.0
+all rows,Resort Hotel,Parking spaces,after booking,2,0,2445.109361,1,0.0,0.247055,1524.208188,40060,0.0,0.321724,32.172404,0.0
+all rows,Resort Hotel,Booking changes,after booking,3,0,815.254899,2,0.0,0.142656,649.384873,40060,0.145789,0.309066,16.327731,0.0
+de-duplicated,City Hotel,Lead time (days),booking time,6,0,2796.574491,5,0.0,0.228786,112.944973,53428,0.105003,0.513298,40.829535,0.0
+de-duplicated,City Hotel,Deposit type,derived from payments up to cancellation,2,15,1841.543205,1,0.0,0.185681,253.738884,53413,0.289492,0.971598,68.210593,0.0
+de-duplicated,City Hotel,Market segment,booking time,6,0,2111.09845,5,0.0,0.198779,222.88609,53428,0.118545,0.360576,24.203097,0.0
+de-duplicated,City Hotel,Distribution channel,booking time,4,4,1139.188702,3,0.0,0.146026,54.360306,53424,0.127349,0.330064,20.271408,0.0
+de-duplicated,City Hotel,Customer type,booking time,4,0,784.52341,3,0.0,0.121177,81.404488,53428,0.088561,0.324231,23.56702,0.0
+de-duplicated,City Hotel,Previous cancellations,booking time,3,0,1203.963058,2,0.0,0.150114,63.68174,53428,0.150943,0.803313,65.236923,0.0
+de-duplicated,City Hotel,Repeat guest,booking time,2,0,302.225895,1,0.0,0.075211,513.058546,53428,0.110656,0.306651,19.599546,0.0
+de-duplicated,City Hotel,Reserved room type,booking time,6,18,204.430957,5,0.0,0.061867,143.852462,53410,0.240084,0.385885,14.580152,0.0
+de-duplicated,City Hotel,ADR quintile (within hotel),as of day before arrival,5,0,573.023998,4,0.0,0.103563,2679.32244,53427,0.208184,0.346521,13.833709,0.0
+de-duplicated,City Hotel,Stay length (nights),may change at check-in,5,0,754.814708,4,0.0,0.11886,86.511043,53428,0.059028,0.539696,48.066817,0.0
+de-duplicated,City Hotel,Special requests,after booking,3,0,1710.077576,2,0.0,0.178905,2707.675489,53428,0.200022,0.382867,18.284514,0.0
+de-duplicated,City Hotel,Parking spaces,after booking,2,0,844.015749,1,0.0,0.125687,569.531032,53428,0.0,0.311438,31.143755,0.0
+de-duplicated,City Hotel,Booking changes,after booking,3,0,1010.585978,2,0.0,0.137531,847.387681,53428,0.135481,0.327427,19.194622,0.0
+de-duplicated,Resort Hotel,Lead time (days),booking time,6,0,2246.573654,5,0.0,0.257173,44.378945,33968,0.059936,0.343791,28.385531,0.0
+de-duplicated,Resort Hotel,Deposit type,derived from payments up to cancellation,3,0,396.55015,2,0.0,0.108047,21.602449,33968,0.173913,0.839378,66.546519,0.0
+de-duplicated,Resort Hotel,Market segment,booking time,6,0,2000.34895,5,0.0,0.242671,44.378945,33968,0.121185,0.338487,21.730188,0.0
+de-duplicated,Resort Hotel,Distribution channel,booking time,3,1,715.448868,2,0.0,0.145131,580.935143,33967,0.127728,0.272772,14.504326,0.0
+de-duplicated,Resort Hotel,Customer type,booking time,4,0,643.008907,3,0.0,0.137586,64.10292,33968,0.086331,0.263229,17.689817,0.0
+de-duplicated,Resort Hotel,Previous cancellations,booking time,3,0,525.250501,2,0.0,0.124351,15.497409,33968,0.228326,0.668934,44.060873,0.0
+de-duplicated,Resort Hotel,Repeat guest,booking time,2,0,371.18336,1,0.0,0.104534,400.819359,33968,0.042179,0.245002,20.282244,0.0
+de-duplicated,Resort Hotel,Reserved room type,booking time,7,11,480.402837,6,0.0,0.118943,139.92143,33957,0.162289,0.407718,24.542919,0.0
+de-duplicated,Resort Hotel,ADR quintile (within hotel),as of day before arrival,5,0,942.044637,4,0.0,0.166536,1396.921247,33967,0.1493,0.346618,19.731734,0.0
+de-duplicated,Resort Hotel,Stay length (nights),may change at check-in,5,0,788.295123,4,0.0,0.152338,85.235751,33968,0.033058,0.286634,25.357649,0.0
+de-duplicated,Resort Hotel,Special requests,after booking,3,0,87.733429,2,0.0,0.050822,1284.641309,33968,0.209285,0.255603,4.631776,0.0
+de-duplicated,Resort Hotel,Parking spaces,after booking,2,0,1977.665946,1,0.0,0.241291,1271.961611,33968,0.0,0.27936,27.935974,0.0
+de-duplicated,Resort Hotel,Booking changes,after booking,3,0,422.212064,2,0.0,0.111489,511.649317,33968,0.142447,0.259012,11.65643,0.0

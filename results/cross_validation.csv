@@ -1,0 +1,51 @@
+check,method,pipeline_value,independent_value,abs_difference,tolerance,pass
+"Bookings, City Hotel (all rows)",SQLite query on raw CSV,79330,79330,0,0,True
+"Cancellation rate, City Hotel (all rows)",SQLite query on raw CSV,0.41727,0.4172696332,3.668221353e-07,1e-06,True
+"Bookings, Resort Hotel (all rows)",SQLite query on raw CSV,40060,40060,0,0,True
+"Cancellation rate, Resort Hotel (all rows)",SQLite query on raw CSV,0.277634,0.2776335497,4.503245132e-07,1e-06,True
+"Bookings, Both hotels (all rows)",SQLite query on raw CSV,119390,119390,0,0,True
+"Cancellation rate, Both hotels (all rows)",SQLite query on raw CSV,0.370416,0.3704162828,2.827707513e-07,1e-06,True
+"Bookings, City Hotel (de-duplicated)",SQLite query on raw CSV,53428,53428,0,0,True
+"Cancellation rate, City Hotel (de-duplicated)",SQLite query on raw CSV,0.300386,0.3003855656,4.343789773e-07,1e-06,True
+"Bookings, Resort Hotel (de-duplicated)",SQLite query on raw CSV,33968,33968,0,0,True
+"Cancellation rate, Resort Hotel (de-duplicated)",SQLite query on raw CSV,0.234809,0.2348092322,2.322185587e-07,1e-06,True
+"Bookings, Both hotels (de-duplicated)",SQLite query on raw CSV,87396,87396,0,0,True
+"Cancellation rate, Both hotels (de-duplicated)",SQLite query on raw CSV,0.274898,0.2748981647,1.646757289e-07,1e-06,True
+"Booked revenue Sep 2016-Aug 2017, City Hotel",SQLite query on raw CSV,14518877.29,14518877.29,0,1e-06,True
+"Revenue at risk Sep 2016-Aug 2017, City Hotel",SQLite query on raw CSV,6481180.75,6481180.75,0,1e-06,True
+"Share of revenue at risk Sep 2016-Aug 2017, City Hotel",SQLite query on raw CSV,0.446397,0.4463968267,1.732657477e-07,1e-06,True
+"Booked revenue Sep 2016-Aug 2017, Resort Hotel",SQLite query on raw CSV,8685082.51,8685082.51,0,1e-06,True
+"Revenue at risk Sep 2016-Aug 2017, Resort Hotel",SQLite query on raw CSV,3203056.66,3203056.66,0,1e-06,True
+"Share of revenue at risk Sep 2016-Aug 2017, Resort Hotel",SQLite query on raw CSV,0.3688,0.3687997962,2.037617948e-07,1e-06,True
+"Booked revenue Sep 2016-Aug 2017, Both hotels",SQLite query on raw CSV,23203959.8,23203959.8,0,1e-06,True
+"Revenue at risk Sep 2016-Aug 2017, Both hotels",SQLite query on raw CSV,9684237.41,9684237.41,0,1e-06,True
+"Share of revenue at risk Sep 2016-Aug 2017, Both hotels",SQLite query on raw CSV,0.417353,0.4173527921,2.079131942e-07,1e-06,True
+"Revenue at risk Sep 2016-Aug 2017, both hotels (de-duplicated)",SQLite query on raw CSV,7043501.53,7043501.53,0,1e-06,True
+Share of revenue at risk released 1-7 days,SQLite query on raw CSV,0.059584,0.05958377987,2.201347767e-07,1e-06,True
+Share of revenue at risk released 31-90 days,SQLite query on raw CSV,0.277102,0.2771021833,1.83309651e-07,1e-06,True
+Share of revenue at risk released 8-30 days,SQLite query on raw CSV,0.207814,0.2078142382,2.382095938e-07,1e-06,True
+Share of revenue at risk released >90 days,SQLite query on raw CSV,0.427263,0.4272631716,1.715665467e-07,1e-06,True
+Share of revenue at risk released No-show,SQLite query on raw CSV,0.018483,0.01848266956,3.304389282e-07,1e-06,True
+Share of revenue at risk released Same day,SQLite query on raw CSV,0.009754,0.009753957488,4.251208666e-08,1e-06,True
+"Bookings, deposit type No Deposit",SQLite query on raw CSV,104641,104641,0,0,True
+"Cancellation rate, deposit type No Deposit",SQLite query on raw CSV,0.28377,0.2837702239,2.239084106e-07,1e-06,True
+"Bookings, deposit type Non Refund",SQLite query on raw CSV,14587,14587,0,0,True
+"Cancellation rate, deposit type Non Refund",SQLite query on raw CSV,0.993624,0.9936244601,4.601357374e-07,1e-06,True
+"Cancellation rate, City Hotel, lead time 0-7 days",SQLite query on raw CSV,0.122039,0.1220392302,2.30199852e-07,1e-06,True
+"Cancellation rate, City Hotel, lead time 181-365 days",SQLite query on raw CSV,0.627211,0.6272114575,4.574557709e-07,1e-06,True
+"Cancellation rate, Resort Hotel, lead time 0-7 days",SQLite query on raw CSV,0.065227,0.06522712016,1.201611099e-07,1e-06,True
+"Cancellation rate, Resort Hotel, lead time 181-365 days",SQLite query on raw CSV,0.41274,0.412739726,2.739726027e-07,1e-06,True
+"ROC-AUC, logistic (main)",numpy/scipy re-scoring of saved predictions,0.810117,0.8101166507,3.493132457e-07,0.0001,True
+"PR-AUC, logistic (main)",numpy/scipy re-scoring of saved predictions,0.767562,0.7675623922,3.922097445e-07,0.0001,True
+"Brier score, logistic (main)",numpy/scipy re-scoring of saved predictions,0.165652,0.1656516673,3.326574098e-07,0.0001,True
+"ROC-AUC, gradient boosting",numpy/scipy re-scoring of saved predictions,0.815867,0.8158671567,1.566748734e-07,0.0001,True
+"PR-AUC, gradient boosting",numpy/scipy re-scoring of saved predictions,0.772271,0.7722709439,5.613691578e-08,0.0001,True
+"Brier score, gradient boosting",numpy/scipy re-scoring of saved predictions,0.163735,0.1637346317,3.682965164e-07,0.0001,True
+"ROC-AUC, rate lookup rule",numpy/scipy re-scoring of saved predictions,0.727078,0.7270778794,1.205709154e-07,0.0001,True
+"PR-AUC, rate lookup rule",numpy/scipy re-scoring of saved predictions,0.661682,0.6616819457,5.430833827e-08,0.0001,True
+"Brier score, rate lookup rule",numpy/scipy re-scoring of saved predictions,0.185844,0.1858439936,6.440221689e-09,0.0001,True
+Share of cancellations in the top 20% of scores,numpy/scipy re-scoring of saved predictions,0.419752,0.4197523023,3.023181963e-07,0.001,True
+Confusion matrix TP at threshold 0.333,numpy/scipy re-scoring of saved predictions,12181,12181,0,5,True
+Confusion matrix FP at threshold 0.333,numpy/scipy re-scoring of saved predictions,7758,7758,0,5,True
+Confusion matrix FN at threshold 0.333,numpy/scipy re-scoring of saved predictions,3564,3564,0,5,True
+Confusion matrix TN at threshold 0.333,numpy/scipy re-scoring of saved predictions,17184,17184,0,5,True

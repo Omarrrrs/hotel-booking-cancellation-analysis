@@ -1,0 +1,9 @@
+market_segment,City Hotel,Resort Hotel,cancel_rate_both_hotels
+Aviation,0.002988,0.0,0.219409
+Complementary,0.006832,0.005017,0.130552
+Corporate,0.03764,0.057639,0.187347
+Direct,0.076806,0.162581,0.153419
+Groups,0.176163,0.145681,0.61062
+Offline TA/TO,0.211106,0.18652,0.34316
+Online TA,0.488441,0.442561,0.367211
+Undefined,2.5e-05,0.0,1.0

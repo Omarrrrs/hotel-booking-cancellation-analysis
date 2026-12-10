@@ -1,0 +1,15 @@
+variable,when_known,spearman_rho
+total_of_special_requests,after booking,-0.25852
+required_car_parking_spaces,after booking,-0.197397
+booking_changes,after booking,-0.185107
+previous_bookings_not_canceled,booking time,-0.115354
+is_repeated_guest,booking time,-0.084793
+kids,may change at check-in,-0.011663
+total_nights,may change at check-in,0.036776
+adr_clean,booking time (as of day before arrival),0.050848
+adults,may change at check-in,0.067027
+days_in_waiting_list,after booking,0.098237
+previous_cancellations,booking time,0.270233
+lead_time,booking time,0.316635
+is_prt,nationality confirmed at check-in,0.336122
+is_non_refund,derived from payments up to cancellation,0.481457

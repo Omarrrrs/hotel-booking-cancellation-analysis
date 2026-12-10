@@ -1,0 +1,15 @@
+measure,No Deposit,Non Refund
+bookings,104641.0,14587.0
+cancellation_rate,0.28377,0.993624
+share_city_hotel,0.634952,0.882155
+share_groups_or_offline_ta_to,0.284,0.971961
+share_identical_rows,0.175744,0.928841
+median_batch_size,2.0,28.0
+median_lead_time,56.0,183.0
+share_country_prt,0.328418,0.971824
+share_with_special_requests,0.468554,0.001645
+share_repeat_guest,0.03576,0.004387
+share_previous_cancellation,0.027121,0.249949
+share_cancelled_over_30_days_ahead,0.151059,0.870844
+distinct_rows_after_deduplication,86251.0,1038.0
+cancellation_rate_after_deduplication,0.266849,0.947013

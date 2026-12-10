@@ -1,0 +1,19 @@
+metric,hotel,article,file,match
+Bookings,Resort Hotel,40060.0,40060.0,True
+Bookings,City Hotel,79330.0,79330.0,True
+is_canceled = 1,Resort Hotel,11122.0,11122.0,True
+is_canceled = 1,City Hotel,33102.0,33102.0,True
+Status Canceled,Resort Hotel,10831.0,10831.0,True
+Status Canceled,City Hotel,32186.0,32186.0,True
+Status No-Show,Resort Hotel,291.0,291.0,True
+Status No-Show,City Hotel,916.0,916.0,True
+Agent NULL,Resort Hotel,8209.0,8209.0,True
+Agent NULL,City Hotel,8131.0,8131.0,True
+Company NULL,Resort Hotel,36952.0,36952.0,True
+Company NULL,City Hotel,75641.0,75641.0,True
+Deposit Non Refund,Resort Hotel,1719.0,1719.0,True
+Deposit Non Refund,City Hotel,12868.0,12868.0,True
+ADR minimum,Resort Hotel,-6.38,-6.38,True
+ADR minimum,City Hotel,0.0,0.0,True
+ADR maximum,Resort Hotel,508.0,508.0,True
+ADR maximum,City Hotel,5400.0,5400.0,True
