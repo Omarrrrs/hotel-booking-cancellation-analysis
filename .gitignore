@@ -1,0 +1,20 @@
+# Generated data (rebuilt by run_all.py); data/raw/hotels.csv stays tracked (CC BY 4.0)
+data/processed/
+*.db
+*.sqlite
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+
+# OS
+.DS_Store
+
+# Private workspace files
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+_private/
